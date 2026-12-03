@@ -11,4 +11,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - run: python tools/validate_lessons.py
       - run: mkdocs build --strict

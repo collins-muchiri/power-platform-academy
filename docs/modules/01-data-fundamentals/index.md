@@ -1,7 +1,23 @@
 # Module 01: Data fundamentals
 
-**Purpose:** Understand data sources, tables, columns, relationships, keys, validation and data quality before building apps.
+**Level:** Beginner | **Estimated time:** 3-4 hours | **Track:** App maker
 
-**Outcomes:** Model a small business dataset, choose an appropriate data source, identify data quality risks and document a relationship.
+## Purpose
+Understand entities, attributes, keys, relationships, validation and data quality before building apps.
 
-**Lab:** Model synthetic grant applications, applicants and review decisions.
+## Measurable outcomes
+Learners can identify entities and attributes, define stable keys, explain one-to-many relationships, validate references and classify common data defects.
+
+## Lessons
+- [Model data before building an app](lesson-01-model-data.md)
+- [Relationships, validation and data quality](lesson-02-quality-and-relations.md)
+- [Module assessment](assessment.md)
+
+## Practical lab
+Model the synthetic Staff, Team, Location and Attendance data in [the project dataset](../../../..//labs/staff-attendance/README.md). Complete the [data dictionary](../../../..//labs/staff-attendance/data/data-dictionary.csv).
+
+## Completion gate
+Submit a relationship diagram, data dictionary, five validation rules and five test cases.
+
+## Further practice
+Use the [foundation quiz](../../../tools/quiz-engine/index.html).

@@ -1,5 +1,8 @@
 # Power Platform Academy
 
+> **Interactive course website:** [Launch Power Platform Academy ↗](https://collins-muchiri.github.io/power-platform-academy/)
+
+
 An independent, free-first learning academy for Microsoft Power Apps and Power Automate. Designed for self-paced learners, instructor-led cohorts and technical reference use.
 
 > This is an independent community project. Microsoft, Power Apps, Power Automate, Dataverse and Power Platform are trademarks of Microsoft Corporation. This project is not affiliated with or endorsed by Microsoft.

@@ -1,0 +1,24 @@
+name: Content correction
+description: Report inaccurate or outdated lesson content
+title: "[Correction]: "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Lesson or file path
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is incorrect?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+  - type: input
+    id: verified
+    attributes:
+      label: Date checked (YYYY-MM-DD)

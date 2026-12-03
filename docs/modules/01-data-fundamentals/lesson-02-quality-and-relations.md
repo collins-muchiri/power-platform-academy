@@ -20,6 +20,10 @@ licence_required: false
 
 # Relationships, validation and data quality
 
+## Why it matters
+
+Data quality determines whether attendance totals and operational decisions can be trusted. Validation rules make errors visible before they become reporting problems.
+
 ## Guided practice
 
 Use the synthetic CSVs under `labs/staff-attendance/data/`.

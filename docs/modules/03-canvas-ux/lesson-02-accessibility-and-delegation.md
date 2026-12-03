@@ -17,7 +17,7 @@ sources:
   - https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/accessibility
   - https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/delegation-overview
 preview_features: []
-licence_required: UNVERIFIED: needs tenant confirmation
+licence_required: "UNVERIFIED: needs tenant confirmation"
 ---
 
 # Accessibility, responsive layout and delegation

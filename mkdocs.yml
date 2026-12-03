@@ -33,7 +33,7 @@ nav:
       - Licensing: start/licensing.md
       - Troubleshooting: start/troubleshooting.md
       - Glossary: start/glossary.md
-      - Learner contract: ../LEARNER-CONTRACT.md
+      - Learner contract: start/learner-contract.md
   - Learning tools:
       - Roadmap: tools/roadmap-app/index.html
       - Foundation quiz: tools/quiz-engine/index.html

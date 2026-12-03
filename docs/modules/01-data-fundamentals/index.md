@@ -14,7 +14,7 @@ Learners can identify entities and attributes, define stable keys, explain one-t
 - [Module assessment](assessment.md)
 
 ## Practical lab
-Model the synthetic Staff, Team, Location and Attendance data in [the project dataset](../../projects/staff-attendance/). Complete the [data dictionary](https://github.com/collins-muchiri/power-platform-academy/blob/main/labs/staff-attendance/data/data-dictionary.csv).
+Model the synthetic Staff, Team, Location and Attendance data in [the project dataset](../../projects/staff-attendance/README.md). Complete the [data dictionary](https://github.com/collins-muchiri/power-platform-academy/blob/main/labs/staff-attendance/data/data-dictionary.csv).
 
 ## Completion gate
 Submit a relationship diagram, data dictionary, five validation rules and five test cases.

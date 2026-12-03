@@ -50,3 +50,7 @@ flowchart TD
 ## Learning principles
 
 Every module connects a realistic work scenario to a mental model, guided build, practical task, assessment and evidence. Use synthetic data only. Verify tenant-specific access and licensing before attempting platform labs.
+
+---
+
+*Course site deployment is managed through the repository's GitHub Actions workflow.*

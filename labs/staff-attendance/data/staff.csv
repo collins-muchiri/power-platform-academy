@@ -1,0 +1,7 @@
+StaffID,FullName,TeamID,Role,Active
+STF001,Amina Njoroge,TEAM01,Programme Officer,true
+STF002,Daniel Otieno,TEAM02,Data Assistant,true
+STF003,Grace Wanjiku,TEAM01,Field Coordinator,true
+STF004,Peter Mwangi,TEAM03,Operations Assistant,true
+STF005,Faith Atieno,TEAM02,Monitoring Officer,true
+STF006,Kevin Kiptoo,TEAM03,Logistics Officer,true

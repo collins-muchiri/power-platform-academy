@@ -36,3 +36,38 @@ Select the best answer and explain why the other options are weaker.
    - C. Enter a real employee record
    - D. Skip all safety checks
    - **Answer: B.** Troubleshooting starts with evidence.
+
+6. Which data belongs in a public learning log?
+   - A. Passwords and tenant secrets
+   - B. Task, result, safe evidence and next step
+   - C. Staff identity documents
+   - D. Personal health information
+   - **Answer: B.** Learning evidence must not expose confidential information.
+
+7. What is the purpose of a development environment?
+   - A. Store production-only records
+   - B. Provide an isolated place to build and test
+   - C. Replace all security controls
+   - D. Guarantee a free licence
+   - **Answer: B.** Development should be separated from production.
+
+8. What should happen when a Microsoft product feature is not confirmed?
+   - A. Present it as guaranteed
+   - B. Mark it for verification and cite an official source
+   - C. Remove all documentation
+   - D. Ask learners to guess
+   - **Answer: B.** Product claims need evidence and a verification date.
+
+9. Why should a learner record failed tests?
+   - A. To hide mistakes
+   - B. To show reproducible troubleshooting and improvement
+   - C. To avoid retesting
+   - D. To claim success
+   - **Answer: B.** Failures provide evidence about system behaviour and remediation.
+
+10. What makes an acceptance criterion useful?
+    - A. It is broad and subjective
+    - B. It describes an observable result that can be tested
+    - C. It is a list of tools
+    - D. It has no pass condition
+    - **Answer: B.** A criterion should support a repeatable pass/fail decision.

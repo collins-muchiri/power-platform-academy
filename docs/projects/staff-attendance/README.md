@@ -72,6 +72,8 @@ Business rule for version 1: one attendance record per StaffID per AttendanceDat
 - `scrAttendanceBrowse`: filters and records.
 - `scrSummary`: counts by status and date.
 
+**Detailed implementation:** see the [Power Apps build guide](power-apps-build-guide.md) for list schemas, screen controls, Power Fx formulas, error handling, delegation checks and expanded acceptance tests.
+
 ## 7. Validation rules
 
 - StaffID must reference an active staff record.

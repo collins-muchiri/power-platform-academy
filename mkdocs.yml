@@ -29,12 +29,27 @@ nav:
   - Home: index.md
   - Setup: start/setup.md
   - Licensing: start/licensing.md
+  - Video resources: reference/video-resources.md
+  - Staff and Attendance project: projects/staff-attendance/README.md
+  - Foundation release checklist: reference/foundation-release-checklist.md
   - Verification queue: VERIFY-QUEUE.md
   - Modules:
       - Orientation: modules/00-orientation/index.md
+      - Orientation lesson 1: modules/00-orientation/lesson-01-how-to-learn.md
+      - Orientation lesson 2: modules/00-orientation/lesson-02-environments-and-safety.md
+      - Orientation assessment: modules/00-orientation/assessment.md
       - Data fundamentals: modules/01-data-fundamentals/index.md
+      - Data model: modules/01-data-fundamentals/lesson-01-model-data.md
+      - Data quality: modules/01-data-fundamentals/lesson-02-quality-and-relations.md
+      - Data assessment: modules/01-data-fundamentals/assessment.md
       - Canvas foundations: modules/02-canvas-foundations/index.md
+      - Canvas anatomy: modules/02-canvas-foundations/lesson-01-canvas-app-anatomy.md
+      - Browse and edit: modules/02-canvas-foundations/lesson-02-browse-and-edit.md
+      - Canvas assessment: modules/02-canvas-foundations/assessment.md
       - Canvas UX: modules/03-canvas-ux/index.md
+      - Validation and feedback: modules/03-canvas-ux/lesson-01-validation-and-feedback.md
+      - Accessibility and delegation: modules/03-canvas-ux/lesson-02-accessibility-and-delegation.md
+      - UX assessment: modules/03-canvas-ux/assessment.md
       - Model-driven apps: modules/04-model-driven/index.md
       - Flows: modules/05-flows/index.md
       - Approvals: modules/06-approvals/index.md

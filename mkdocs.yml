@@ -27,12 +27,26 @@ plugins:
   - search
 nav:
   - Home: index.md
-  - Setup: start/setup.md
-  - Licensing: start/licensing.md
+  - Start here:
+      - Setup: start/setup.md
+      - Environments: start/environments.md
+      - Licensing: start/licensing.md
+      - Troubleshooting: start/troubleshooting.md
+      - Glossary: start/glossary.md
+      - Learner contract: ../LEARNER-CONTRACT.md
+  - Learning tools:
+      - Roadmap: tools/roadmap-app/index.html
+      - Foundation quiz: tools/quiz-engine/index.html
+      - Expression simulator: tools/expression-simulator/index.html
   - Video resources: reference/video-resources.md
   - Staff and Attendance project: projects/staff-attendance/README.md
-  - Foundation release checklist: reference/foundation-release-checklist.md
-  - Verification queue: VERIFY-QUEUE.md
+  - Implementation:
+      - Work plan: implementation/foundation-work-plan.md
+      - Decision log: implementation/decision-log.md
+      - Release checklist: reference/foundation-release-checklist.md
+      - Lesson template: reference/lesson-template.md
+      - Capture manifest: assets/CAPTURE-MANIFEST.md
+      - Verification queue: VERIFY-QUEUE.md
   - Modules:
       - Orientation: modules/00-orientation/index.md
       - Orientation lesson 1: modules/00-orientation/lesson-01-how-to-learn.md
@@ -60,3 +74,16 @@ nav:
       - Governance: modules/11-governance/index.md
       - AI and Copilot: modules/12-ai-copilot/index.md
       - Capstone: modules/13-capstone/index.md
+  - Capstone briefs:
+      - Conservancy MRV: capstones/conservancy-mrv.md
+      - Grant disbursement: capstones/grant-disbursement.md
+      - Jobs radar: capstones/jobs-radar.md
+      - Service desk and RPA: capstones/service-desk-rpa.md
+  - Tracks:
+      - App maker: tracks/app-maker.md
+      - Automation engineer: tracks/automation-engineer.md
+      - Admin and governance: tracks/admin-governance.md
+      - Pro developer: tracks/pro-developer.md
+  - Teaching:
+      - Instructor guide: teach/instructor-guide.md
+      - 16-week cohort: teach/cohort-16-week.md

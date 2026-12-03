@@ -22,6 +22,10 @@ licence_required: "UNVERIFIED: needs tenant confirmation"
 
 # Accessibility, responsive layout and delegation
 
+## Why it matters
+
+A usable app must work for different users, devices and data volumes. Accessibility and query correctness are core quality attributes, not optional visual polish.
+
 ## Accessibility checklist
 
 - Every input has a visible label and meaningful accessible name.

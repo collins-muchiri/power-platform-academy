@@ -202,13 +202,12 @@ Set `btnRecordAttendance.OnSelect`:
 
 ```powerfx
 Set(varSelectedStaff, varSelectedStaff);
-NewForm(frmAttendance);
 Navigate(scrAttendanceForm, ScreenTransition.Fade)
 ```
 
 ### scrAttendanceForm
 
-Add an Edit form named `frmAttendance` with DataSource Attendance. For a guided build, use form cards for the fields and set the form Item to the selected record when editing. For the custom Patch flow below, use the controls and formulas as specified.
+For this implementation, use the custom input controls and Patch formula below. Do not add an Edit form for the attendance submission path. If you later choose an Edit form instead, replace the custom Patch flow with SubmitForm and configure the form's OnSuccess and OnFailure properties.
 
 Set `cmbStaff.Items`:
 

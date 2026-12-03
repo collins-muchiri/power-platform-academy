@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Foundation quiz</title><style>
+body{font:16px system-ui;max-width:820px;margin:2rem auto;padding:0 1rem;background:#f5f7fa;color:#18212b}main{background:white;padding:1.4rem;border:1px solid #d7dee8;border-radius:12px}button{display:block;width:100%;text-align:left;padding:.7rem;margin:.4rem 0;background:white;border:1px solid #718096;border-radius:6px;cursor:pointer}button:focus-visible{outline:3px solid #a65d00}.good{border-left:4px solid #18794e;padding:.8rem}.bad{border-left:4px solid #b42318;padding:.8rem}.bar{height:8px;background:#e4e9f0}.bar span{display:block;height:8px;background:#365b91}
+</style></head><body><main><h1>Foundation knowledge check</h1><p>Offline-friendly quiz for Modules 00 and 01. Scores stay in this browser.</p><div class="bar"><span id="progress" style="width:0%"></span></div><p id="counter"></p><section id="question" aria-live="polite"></section><div id="feedback" aria-live="polite"></div><button id="next" disabled>Next question</button><button id="restart">Restart quiz</button></main>
+<script>
+const bank=[
+{m:"00",q:"What is strongest evidence of learning?",a:["Watched a video","Working artefact tested against criteria","Copied a formula"],c:1,e:"An artefact plus a test demonstrates performance."},
+{m:"00",q:"What should you do when licensing is unclear?",a:["Assume access","Use another person's account","Mark it for tenant confirmation"],c:2,e:"Do not guess licensing or access."},
+{m:"00",q:"Why use synthetic data?",a:["Reduce exposure of real personal data","Avoid testing","Prove compliance"],c:0,e:"Synthetic data supports safer practice but does not prove compliance."},
+{m:"01",q:"Why prefer StaffID to FullName as a key?",a:["Names are always unique","Names can change or collide","IDs remove access control"],c:1,e:"Stable identifiers support reliable relationships."},
+{m:"01",q:"What does a foreign key do?",a:["Stores a password","References a related entity key","Sorts a gallery"],c:1,e:"A foreign key represents a relationship."},
+{m:"01",q:"An attendance row references a missing staff ID. What failed?",a:["Referential integrity","Colour contrast","Responsive layout"],c:0,e:"The reference points to no existing staff record."},
+{m:"01",q:"Which fields form the proposed daily attendance key?",a:["FullName and TeamName","StaffID and AttendanceDate","Status and CheckInTime"],c:1,e:"The project rule is one record per staff member per date."}
+];
+let questions=[],index=0,score=0,answered=false;
+const q=document.querySelector("#question"),fb=document.querySelector("#feedback"),next=document.querySelector("#next");
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function render(){answered=false;fb.innerHTML="";next.disabled=true;const item=questions[index];document.querySelector("#counter").textContent="Question "+(index+1)+" of "+questions.length+" | Module "+item.m;document.querySelector("#progress").style.width=(index/questions.length*100)+"%";q.innerHTML="<h2>"+item.q+"</h2>";item.a.forEach((choice,i)=>{const b=document.createElement("button");b.textContent=choice;b.addEventListener("click",()=>choose(i));q.append(b)})}
+function choose(choice){if(answered)return;answered=true;const item=questions[index],ok=choice===item.c;if(ok)score++;fb.className=ok?"good":"bad";fb.textContent=(ok?"Correct. ":"Not quite. ")+item.e;next.disabled=false}
+next.addEventListener("click",()=>{index++;if(index<questions.length)render();else finish()});
+function finish(){document.querySelector("#progress").style.width="100%";document.querySelector("#counter").textContent="Completed";q.innerHTML="<h2>Score: "+score+"/"+questions.length+"</h2><p>"+Math.round(score/questions.length*100)+"% correct</p><p>Review explanations and revisit lessons before retaking.</p><a href='../../docs/modules/00-orientation/lesson-01-how-to-learn/'>Module 00 lesson</a> | <a href='../../docs/modules/01-data-fundamentals/lesson-01-model-data/'>Module 01 lesson</a>";fb.innerHTML="";next.disabled=true;try{let h=JSON.parse(localStorage.getItem("ppa-quiz-history")||"[]");h.push({date:new Date().toISOString(),score,total:questions.length});localStorage.setItem("ppa-quiz-history",JSON.stringify(h.slice(-20)))}catch(e){}}
+document.querySelector("#restart").addEventListener("click",()=>{questions=shuffle(bank);index=0;score=0;render()});questions=shuffle(bank);render();
+</script></body></html>

@@ -36,7 +36,7 @@ flowchart LR
 
 ## Guided practice
 
-1. Open the [academy roadmap](../../../../tools/roadmap-app/index.html).
+1. Open the [academy roadmap](../../tools/roadmap-app/index.html).
 2. Select a role track and beginner level.
 3. Choose a module and note its prerequisites.
 4. Create a local learning log with date, task, result and evidence link.

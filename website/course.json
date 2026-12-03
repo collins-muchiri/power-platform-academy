@@ -1,0 +1,298 @@
+{
+  "owner": "collins-muchiri",
+  "repo": "power-platform-academy",
+  "repoUrl": "https://github.com/collins-muchiri/power-platform-academy",
+  "title": "Power Platform Academy",
+  "shortTitle": "Power Platform",
+  "eyebrow": "MICROSOFT POWER PLATFORM · PRACTICAL COURSE",
+  "heroTitle": "Design, build and govern apps that solve real operational problems.",
+  "description": "A free-first, lab-first learning path for Power Apps, Power Automate, Dataverse, process automation and responsible AI. Learn through realistic public-sector and East African business scenarios, then build a complete staff and attendance solution.",
+  "panelTitle": "From business process to working solution",
+  "panelNote": "Start with the problem and data model, build the app and automation, then test, govern and document the result.",
+  "duration": "Self-paced · 16-week cohort guide",
+  "license": "Open learning materials",
+  "learningModel": "Every module connects a real work scenario to a mental model, guided build, practical task, assessment and evidence. Use synthetic data only.",
+  "stats": [
+    {
+      "value": "14",
+      "label": "structured modules"
+    },
+    {
+      "value": "4",
+      "label": "career learning tracks"
+    },
+    {
+      "value": "1",
+      "label": "end-to-end staff app"
+    },
+    {
+      "value": "Free-first",
+      "label": "learning approach"
+    }
+  ],
+  "tracks": [
+    {
+      "mark": "APP",
+      "title": "App Maker",
+      "description": "Build usable canvas and model-driven apps"
+    },
+    {
+      "mark": "AUT",
+      "title": "Automation Engineer",
+      "description": "Design reliable cloud flows and approvals"
+    },
+    {
+      "mark": "PRO",
+      "title": "Pro Developer",
+      "description": "Extend, integrate and ship solutions"
+    },
+    {
+      "mark": "GOV",
+      "title": "Admin and Governance",
+      "description": "Manage environments, security and ALM"
+    }
+  ],
+  "stages": [
+    {
+      "id": "s0",
+      "title": "Orientation and safe setup",
+      "period": "Start here",
+      "summary": "Understand how to learn, select tools and environments, and protect sensitive information.",
+      "modules": [
+        {
+          "number": "00",
+          "title": "Orientation and learning workflow",
+          "path": "docs/modules/00-orientation/index.md",
+          "summary": "Set expectations, learning habits and the evidence you will produce."
+        },
+        {
+          "number": "00.1",
+          "title": "How to learn the platform",
+          "path": "docs/modules/00-orientation/lesson-01-how-to-learn.md",
+          "summary": "Use a repeatable cycle of concepts, guided work, independent practice and review."
+        },
+        {
+          "number": "00.2",
+          "title": "Environments, access and safety",
+          "path": "docs/modules/00-orientation/lesson-02-environments-and-safety.md",
+          "summary": "Prepare environments and work safely with synthetic data."
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "Data fundamentals",
+      "period": "Foundation",
+      "summary": "Model business information before building screens and automations.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "Data fundamentals and relational thinking",
+          "path": "docs/modules/01-data-fundamentals/index.md",
+          "summary": "Understand entities, records, relationships and operational data."
+        },
+        {
+          "number": "01.1",
+          "title": "Design a useful data model",
+          "path": "docs/modules/01-data-fundamentals/lesson-01-model-data.md",
+          "summary": "Translate a business process into a clear, maintainable data model."
+        },
+        {
+          "number": "01.2",
+          "title": "Data quality and relationships",
+          "path": "docs/modules/01-data-fundamentals/lesson-02-quality-and-relations.md",
+          "summary": "Apply validation, keys, relationships and data-quality controls."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Canvas app foundations",
+      "period": "Build",
+      "summary": "Create the first usable application and connect it to structured data.",
+      "modules": [
+        {
+          "number": "02",
+          "title": "Canvas app foundations",
+          "path": "docs/modules/02-canvas-foundations/index.md",
+          "summary": "Understand canvas app structure and build the first working screens."
+        },
+        {
+          "number": "02.1",
+          "title": "Canvas app anatomy",
+          "path": "docs/modules/02-canvas-foundations/lesson-01-canvas-app-anatomy.md",
+          "summary": "Explore screens, controls, data sources and formulas."
+        },
+        {
+          "number": "02.2",
+          "title": "Browse, create and edit records",
+          "path": "docs/modules/02-canvas-foundations/lesson-02-browse-and-edit.md",
+          "summary": "Build browse and edit patterns for a practical business application."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "App experience and Power Fx",
+      "period": "Build",
+      "summary": "Improve usability, validation, accessibility and formula quality.",
+      "modules": [
+        {
+          "number": "03",
+          "title": "Canvas UX and Power Fx",
+          "path": "docs/modules/03-canvas-ux/index.md",
+          "summary": "Design an accessible and predictable app experience."
+        },
+        {
+          "number": "03.1",
+          "title": "Validation and user feedback",
+          "path": "docs/modules/03-canvas-ux/lesson-01-validation-and-feedback.md",
+          "summary": "Prevent invalid data and communicate application state clearly."
+        },
+        {
+          "number": "03.2",
+          "title": "Accessibility and delegation",
+          "path": "docs/modules/03-canvas-ux/lesson-02-accessibility-and-delegation.md",
+          "summary": "Build inclusive interfaces and understand delegation limits."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Model-driven apps and Dataverse",
+      "period": "Extend",
+      "summary": "Use Dataverse and model-driven patterns for governed business applications.",
+      "modules": [
+        {
+          "number": "04",
+          "title": "Model-driven applications",
+          "path": "docs/modules/04-model-driven/index.md",
+          "summary": "Explore model-driven app architecture, Dataverse and business process design."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Power Automate and approvals",
+      "period": "Automate",
+      "summary": "Automate repetitive work with reliable flows and approval patterns.",
+      "modules": [
+        {
+          "number": "05",
+          "title": "Cloud flows and automation",
+          "path": "docs/modules/05-flows/index.md",
+          "summary": "Design triggers, actions, conditions and reusable automation."
+        },
+        {
+          "number": "06",
+          "title": "Approvals and decisions",
+          "path": "docs/modules/06-approvals/index.md",
+          "summary": "Implement approval routing, accountability and exception handling."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Reliability and integration",
+      "period": "Operate",
+      "summary": "Make solutions robust, observable and connected to other systems.",
+      "modules": [
+        {
+          "number": "07",
+          "title": "Reliability, errors and monitoring",
+          "path": "docs/modules/07-reliability/index.md",
+          "summary": "Handle failures, retries, notifications and operational support."
+        },
+        {
+          "number": "08",
+          "title": "Connectors and integration",
+          "path": "docs/modules/08-integration/index.md",
+          "summary": "Connect services and design integrations with clear boundaries."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "RPA, ALM and governance",
+      "period": "Professional practice",
+      "summary": "Manage desktop automation, solution lifecycle and platform guardrails.",
+      "modules": [
+        {
+          "number": "09",
+          "title": "Robotic process automation",
+          "path": "docs/modules/09-rpa/index.md",
+          "summary": "Identify suitable desktop automation work and document exceptions."
+        },
+        {
+          "number": "10",
+          "title": "Application lifecycle management",
+          "path": "docs/modules/10-alm/index.md",
+          "summary": "Use solutions, environments and controlled release practices."
+        },
+        {
+          "number": "11",
+          "title": "Governance and administration",
+          "path": "docs/modules/11-governance/index.md",
+          "summary": "Apply environment strategy, access controls and responsible platform use."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "AI, Copilot and capstone",
+      "period": "Portfolio",
+      "summary": "Use AI responsibly and demonstrate end-to-end delivery through a capstone.",
+      "modules": [
+        {
+          "number": "12",
+          "title": "AI and Copilot patterns",
+          "path": "docs/modules/12-ai-copilot/index.md",
+          "summary": "Evaluate AI capabilities, human oversight and safe use cases."
+        },
+        {
+          "number": "13",
+          "title": "Capstone: deliver a complete solution",
+          "path": "docs/modules/13-capstone/index.md",
+          "summary": "Scope, build, test, document and present a working solution."
+        }
+      ]
+    }
+  ],
+  "featured": {
+    "title": "Staff and Attendance Management System",
+    "description": "Build a practical staff operations app with staff records, attendance, leave requests, approvals, role-aware screens, reporting and a maintainable data model. Use synthetic staff records and follow the build guide step by step.",
+    "path": "docs/projects/staff-attendance/power-apps-build-guide.md"
+  },
+  "resources": [
+    {
+      "title": "Environment setup",
+      "path": "docs/start/setup.md",
+      "description": "Prepare the tools and access required for hands-on work."
+    },
+    {
+      "title": "Licensing and platform limits",
+      "path": "docs/start/licensing.md",
+      "description": "Understand free, trial, standard and premium requirements."
+    },
+    {
+      "title": "Learning tracks",
+      "path": "docs/tracks/app-maker.md",
+      "description": "Choose a role-based path through the course."
+    },
+    {
+      "title": "Video and practice resources",
+      "path": "docs/reference/video-resources.md",
+      "description": "Use official product references and guided demonstrations."
+    },
+    {
+      "title": "Learner contract",
+      "path": "LEARNER-CONTRACT.md",
+      "description": "Understand the practical work and safety expectations."
+    },
+    {
+      "title": "Capstone briefs",
+      "path": "docs/capstones/service-desk-rpa.md",
+      "description": "Explore applied projects beyond the main staff app."
+    }
+  ]
+}

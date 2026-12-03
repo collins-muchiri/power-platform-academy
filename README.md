@@ -17,7 +17,7 @@ An independent, free-first learning academy for Microsoft Power Apps and Power A
 1. Read [the learner contract](LEARNER-CONTRACT.md).
 2. Review [setup](docs/start/setup.md), [licensing](docs/start/licensing.md) and [environments](docs/start/environments.md).
 3. Begin with [Module 00](docs/modules/00-orientation/index.md).
-4. Use the [interactive roadmap](tools/roadmap-app/index.html).
+4. Use the [interactive roadmap](tools/roadmap-app/index.html), [foundation quiz](tools/quiz-engine/index.html) and [expression simulator](tools/expression-simulator/index.html).\n5. Build the [Staff and Attendance Management project](docs/projects/staff-attendance/README.md) using the synthetic datasets in `labs/staff-attendance/`.
 
 ## Principles
 - Lab-first instruction with measurable outcomes.

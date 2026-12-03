@@ -1,0 +1,11 @@
+TestID,Scenario,Input,ExpectedResult
+SA-01,Staff list,Open staff browse,6 synthetic records available
+SA-02,Search,Search STF001,Only Amina Njoroge is matched
+SA-03,Missing staff,Blank StaffID,Submission blocked with field message
+SA-04,Invalid status,Status=Unknown,Submission blocked
+SA-05,Duplicate,Same StaffID and AttendanceDate,Duplicate prevented or controlled conflict shown
+SA-06,Status filter,Filter Present,Only Present records displayed
+SA-07,Date filter,Filter 2026-11-02,Only matching date displayed
+SA-08,Summary,Count by status,Counts reconcile with filtered source records
+SA-09,Keyboard,Use keyboard only,All controls reachable with visible focus
+SA-10,Connection failure,Data source unavailable,Clear error and no false success message

@@ -1,0 +1,19 @@
+Entity,Field,Type,Required,Rule
+Staff,StaffID,Text,Yes,Unique stable identifier
+Staff,FullName,Text,Yes,Display name only; not a key
+Staff,TeamID,Text,Yes,Must exist in Teams.TeamID
+Staff,Role,Text,Yes,Role title
+Staff,Active,Boolean,Yes,Only active staff can be selected for new attendance
+Team,TeamID,Text,Yes,Unique stable identifier
+Team,TeamName,Text,Yes,Unique team name within this sample
+Team,Department,Text,Yes,Owning department
+Location,LocationID,Text,Yes,Unique stable identifier
+Location,LocationName,Text,Yes,Display name
+Location,County,Text,Yes,Kenyan county name
+Attendance,AttendanceID,Text,Yes,Unique record identifier
+Attendance,StaffID,Text,Yes,Must exist in Staff.StaffID
+Attendance,AttendanceDate,Date,Yes,ISO date YYYY-MM-DD
+Attendance,Status,Choice,Yes,Present|Absent|Late|Leave
+Attendance,LocationID,Text,Yes,Must exist in Locations.LocationID
+Attendance,CheckInTime,Time,Conditional,Required only if business policy requires it for Present or Late
+Attendance,Notes,Text,No,No sensitive personal or medical details

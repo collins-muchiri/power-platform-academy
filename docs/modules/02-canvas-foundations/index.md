@@ -14,7 +14,7 @@ Learners can describe canvas app anatomy, sketch navigation, connect an approved
 - [Module assessment](assessment.md)
 
 ## Practical lab
-Build the Staff browse and details experience using synthetic records from the [Staff and Attendance lab](../../../..//labs/staff-attendance/README.md).
+Build the Staff browse and details experience using synthetic records from the [Staff and Attendance lab](../../../labs/staff-attendance/README.md).
 
 ## Completion gate
 Demonstrate working navigation, a staff browse view, selected-record details and an empty-state message.

@@ -20,4 +20,4 @@ Create a personal learning plan and environment readiness record. Do not include
 Submit a learning plan, readiness checklist and three measurable milestones. A learner who cannot access a Power Platform environment can complete the planning and data-model exercises offline.
 
 ## Further practice
-Use the [foundation quiz](../../../tools/quiz-engine/index.html) and consult the [video and visual resources](../../reference/video-resources.md).
+Use the [foundation quiz](../../tools/quiz-engine/index.html) and consult the [video and visual resources](../../reference/video-resources.md).

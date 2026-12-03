@@ -20,4 +20,4 @@ Improve the Staff and Attendance app. Add required-field validation, status rule
 Submit a validation matrix, keyboard test, responsive-layout review and delegation risk note.
 
 ## Further practice
-Use the [expression concept simulator](../../../tools/expression-simulator/index.html) and consult the official [Power Fx overview](https://learn.microsoft.com/en-us/power-platform/power-fx/overview).
+Use the [expression concept simulator](../../tools/expression-simulator/index.html) and consult the official [Power Fx overview](https://learn.microsoft.com/en-us/power-platform/power-fx/overview).

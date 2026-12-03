@@ -1,0 +1,47 @@
+site_name: Power Platform Academy
+site_description: Free-first, lab-first learning for Power Apps and Power Automate
+site_url: https://collins-muchiri.github.io/power-platform-academy/
+repo_url: https://github.com/collins-muchiri/power-platform-academy
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+plugins:
+  - search
+nav:
+  - Home: index.md
+  - Setup: start/setup.md
+  - Licensing: start/licensing.md
+  - Verification queue: VERIFY-QUEUE.md
+  - Modules:
+      - Orientation: modules/00-orientation/index.md
+      - Data fundamentals: modules/01-data-fundamentals/index.md
+      - Canvas foundations: modules/02-canvas-foundations/index.md
+      - Canvas UX: modules/03-canvas-ux/index.md
+      - Model-driven apps: modules/04-model-driven/index.md
+      - Flows: modules/05-flows/index.md
+      - Approvals: modules/06-approvals/index.md
+      - Reliability: modules/07-reliability/index.md
+      - Integration: modules/08-integration/index.md
+      - RPA: modules/09-rpa/index.md
+      - ALM: modules/10-alm/index.md
+      - Governance: modules/11-governance/index.md
+      - AI and Copilot: modules/12-ai-copilot/index.md
+      - Capstone: modules/13-capstone/index.md

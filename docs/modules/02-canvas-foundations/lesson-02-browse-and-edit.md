@@ -22,6 +22,10 @@ licence_required: "UNVERIFIED: needs tenant confirmation"
 
 # Browse, select and edit records
 
+## Why it matters
+
+A useful app helps people find the correct record quickly and understand which record they are changing. Clear browse and detail patterns reduce accidental updates.
+
 ## Guided build
 
 1. Choose an approved data source available in your learning environment. A local CSV is suitable for data inspection but is not automatically a live Power Apps connector.
@@ -31,6 +35,16 @@ licence_required: "UNVERIFIED: needs tenant confirmation"
 5. Add labels for StaffID, FullName and TeamID.
 6. Add a details screen or panel that displays the selected staff record.
 7. Test with at least five synthetic staff rows.
+
+## Mental model
+
+```mermaid
+flowchart LR
+ A[Staff data source] --> B[Gallery items]
+ B --> C[Selected record]
+ C --> D[Details view]
+ D --> E[User confirms next action]
+```
 
 ## Formula concepts
 

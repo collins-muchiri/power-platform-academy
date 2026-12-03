@@ -17,7 +17,7 @@ sources:
   - https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-form-detail
   - https://learn.microsoft.com/en-us/power-platform/power-fx/overview
 preview_features: []
-licence_required: UNVERIFIED: needs tenant confirmation
+licence_required: "UNVERIFIED: needs tenant confirmation"
 ---
 
 # Input validation and user feedback

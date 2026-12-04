@@ -2,13 +2,6 @@ name: Deploy Power Platform Academy website
 on:
   push:
     branches: [main]
-    paths:
-      - 'website/**'
-      - 'docs/**'
-      - 'labs/**'
-      - 'assessments/**'
-      - 'README.md'
-      - '.github/workflows/docs-deploy.yml'
   workflow_dispatch:
 
 permissions:
@@ -30,13 +23,34 @@ jobs:
       - name: Check out course
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install documentation dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Build learner portal search index
+        run: python scripts/build_portal_search_index.py
+
+      - name: Build MkDocs documentation
+        run: mkdocs build --strict --site-dir _publish/documentation
+
+      - name: Assemble the interactive portal and documentation
+        run: |
+          mkdir -p _publish
+          cp -R website/. _publish/
+          test -s _publish/index.html
+          test -s _publish/documentation/index.html
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Upload course website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: website
+          path: _publish
 
       - name: Deploy course website
         id: deployment

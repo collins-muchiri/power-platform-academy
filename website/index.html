@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101a2b">
-  <meta name="description" content="A free, project-led course with structured lessons, practical labs and portfolio projects.">
-  <title>Course | Kamama Learning</title>
+  <meta name="description" content="A free, project-led course portal with structured lessons, practical labs, progress tracking and portfolio notes.">
+  <title>Course portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,39 +15,45 @@
   <script defer src="app.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#pageContent">Skip to main content</a>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar" aria-label="Course navigation">
       <a class="brand" href="./" aria-label="Course home">
-        <span class="brand-mark">K</span>
-        <span class="brand-copy"><strong>Kamama Academy</strong><small id="brandCourse">Course portal</small></span>
+        <span class="brand-mark" id="brandMark">K</span>
+        <span class="brand-copy"><strong id="brandName">Course portal</strong><small id="brandCourse">Loading course...</small></span>
       </a>
       <div class="sidebar-rule"></div>
-      <button class="side-home" data-action="home"><span class="nav-icon">⌂</span> Course overview</button>
+      <button class="side-home" data-action="home"><span class="nav-icon" aria-hidden="true">&#8962;</span> Course overview</button>
       <div class="nav-label">YOUR LEARNING PATH</div>
       <nav id="courseNav" class="course-nav"></nav>
       <div class="sidebar-bottom">
-        <div class="mini-progress">
+        <div class="mini-progress" role="group" aria-label="Course progress">
           <div class="mini-progress-head"><span>Course progress</span><strong id="sidebarProgress">0%</strong></div>
           <div class="progress-track"><span id="sidebarProgressBar"></span></div>
-          <small id="sidebarProgressText">0 lessons completed</small>
+          <small id="sidebarProgressText" aria-live="polite">0 of 0 lessons completed</small>
         </div>
-        <a class="sidebar-link" id="repoLink" href="#" target="_blank" rel="noopener">View source repository ↗</a>
+        <button class="sidebar-record" id="recordOpen" type="button">My learning record</button>
+        <a class="sidebar-link" id="repoLink" href="#" target="_blank" rel="noopener">View source repository &#8599;</a>
       </div>
     </aside>
 
-    <main class="main-area">
+    <main class="main-area" id="mainArea">
+      <div class="read-progress" aria-hidden="true"><span id="readProgressBar"></span></div>
       <header class="topbar">
         <div class="topbar-left">
-          <button class="mobile-menu" id="menuToggle" aria-label="Open course navigation" aria-expanded="false">☰</button>
-          <div class="breadcrumbs"><span>Academy</span><span class="crumb-sep">/</span><strong id="crumbCurrent">Overview</strong></div>
+          <button class="mobile-menu" id="menuToggle" aria-label="Open course navigation" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+          <div class="breadcrumbs" aria-label="Breadcrumb"><span>Academy</span><span class="crumb-sep" aria-hidden="true">/</span><strong id="crumbCurrent">Overview</strong></div>
         </div>
         <div class="topbar-right">
           <label class="search-box">
-            <span aria-hidden="true">⌕</span>
-            <input id="courseSearch" type="search" placeholder="Search lessons, topics..." autocomplete="off" aria-label="Search course lessons">
-            <kbd>/</kbd>
+            <span aria-hidden="true">&#8981;</span>
+            <input id="courseSearch" type="search" placeholder="Search lessons, topics..." autocomplete="off" aria-label="Search course lessons" aria-describedby="searchStatus">
+            <kbd aria-hidden="true">/</kbd>
           </label>
-          <a class="top-repo" id="topRepoLink" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+          <span id="searchStatus" class="search-status" role="status" aria-live="polite"></span>
+          <button class="top-tool" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark theme"><span id="themeIcon" aria-hidden="true">&#9789;</span><span class="top-tool-label">Theme</span></button>
+          <button class="top-tool" id="recordOpenTop" type="button"><span aria-hidden="true">&#9737;</span><span class="top-tool-label">Record</span></button>
+          <a class="top-repo" id="topRepoLink" href="#" target="_blank" rel="noopener">GitHub &#8599;</a>
         </div>
       </header>
 
@@ -55,8 +61,8 @@
         <div class="loading-state"><span class="loader"></span><p>Loading your course...</p></div>
       </section>
       <footer class="site-footer">
-        <span id="footerCourse">Kamama Academy</span>
-        <span>Open learning · Practical work · Reproducible evidence</span>
+        <span id="footerCourse">Course portal</span>
+        <span>Open learning &middot; Practical work &middot; Reproducible evidence</span>
       </footer>
     </main>
   </div>

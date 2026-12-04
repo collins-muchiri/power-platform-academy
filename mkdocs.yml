@@ -1,6 +1,6 @@
 site_name: Power Platform Academy
 site_description: Free-first, lab-first learning for Power Apps and Power Automate
-site_url: https://collins-muchiri.github.io/power-platform-academy/
+site_url: https://collins-muchiri.github.io/power-platform-academy/documentation/
 repo_url: https://github.com/collins-muchiri/power-platform-academy
 theme:
   name: material
@@ -34,6 +34,8 @@ nav:
       - Troubleshooting: start/troubleshooting.md
       - Glossary: start/glossary.md
       - Learner contract: start/learner-contract.md
+      - Accessibility: ACCESSIBILITY.md
+      - Learning experience standard: LEARNING_EXPERIENCE_STANDARD.md
   - Learning tools:
       - Roadmap: tools/roadmap-app/index.html
       - Foundation quiz: tools/quiz-engine/index.html
@@ -82,6 +84,7 @@ nav:
       - Jobs radar: capstones/jobs-radar.md
       - Service desk and RPA: capstones/service-desk-rpa.md
   - Tracks:
+      - Dependency map: tracks/index.md
       - App maker: tracks/app-maker.md
       - Automation engineer: tracks/automation-engineer.md
       - Admin and governance: tracks/admin-governance.md

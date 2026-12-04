@@ -5,6 +5,8 @@
   const params = new URLSearchParams(location.search);
   let course = null;
   let units = [];
+  let lessonSearch = new Map();
+  let searchIndexLoaded = false;
   let currentPath = "";
   let completed = new Set();
 
@@ -28,6 +30,13 @@
     $("#sidebarProgressText").textContent = done + " of " + total + " lessons completed";
   }
   const flatten = stages => (stages || []).flatMap(s => (s.modules || []).map((u,i) => ({...u,stage:s,number:u.number || i+1})));
+  function searchSnippet(text, query) {
+    const content=String(text||"").replace(/\s+/g," ").trim();
+    const at=content.toLowerCase().indexOf(query.toLowerCase());
+    if(at<0)return "";
+    const start=Math.max(0,at-70), end=Math.min(content.length,at+query.length+110);
+    return (start?"…":"")+content.slice(start,end)+(end<content.length?"…":"");
+  }
   function rawUrl(path) {
     return "https://raw.githubusercontent.com/" + course.owner + "/" + course.repo + "/main/" + path.split("/").map(encodeURIComponent).join("/");
   }
@@ -84,11 +93,17 @@
   }
   function renderSearch(query) {
     const q=query.trim().toLowerCase();
-    const found=units.filter(u=>(u.title+" "+(u.summary||"")+" "+(u.stage?.title||"")).toLowerCase().includes(q));
+    const found=units.map(u=>{
+      const indexed=lessonSearch.get(u.path)||"";
+      const metadata=(u.title+" "+(u.summary||"")+" "+(u.stage?.title||"")).toLowerCase();
+      const match=metadata.includes(q)||indexed.toLowerCase().includes(q);
+      return match?{...u,snippet:searchSnippet(indexed,q)}:null;
+    }).filter(Boolean);
     currentPath="";
     header("Search results");
     renderNav();
-    page.innerHTML='<div class="section-head"><div><p class="section-kicker">COURSE SEARCH</p><h2>Results for “'+esc(query)+'”</h2></div><p>'+found.length+' matching lessons found across the curriculum.</p></div>'+(found.length?'<div class="search-results">'+found.map(u=>'<a href="#" class="search-result" data-path="'+esc(u.path)+'"><div><strong>'+esc(u.title)+'</strong><p>'+esc(u.stage.title)+' · '+esc(u.summary||"Open lesson")+'</p></div><small>Open lesson →</small></a>').join("")+'</div>':'<div class="empty-state">No lessons match that search. Try a broader topic such as “data”, “model”, “automation” or “statistics”.</div>');
+    const searchNote=searchIndexLoaded?"Search includes lesson content, titles, and summaries.":"The lesson text index could not be loaded; results use titles and summaries only.";
+    page.innerHTML='<div class="section-head"><div><p class="section-kicker">COURSE SEARCH</p><h2>Results for “'+esc(query)+'”</h2></div><p>'+found.length+' matching lessons found. '+esc(searchNote)+'</p></div>'+(found.length?'<div class="search-results">'+found.map(u=>'<a href="#" class="search-result" data-path="'+esc(u.path)+'"><div><strong>'+esc(u.title)+'</strong><p>'+esc(u.stage.title)+' · '+esc(u.snippet||u.summary||"Open lesson")+'</p></div><small>Open lesson →</small></a>').join("")+'</div>':'<div class="empty-state">No lessons match that search. Try a broader topic such as “data”, “model”, “automation” or “statistics”.</div>');
   }
   function rewriteArticleLinks(article,path) {
     const base=rawUrl(path);
@@ -199,6 +214,14 @@
       course=await response.json();
       course.owner=course.owner||"collins-muchiri";
       units=flatten(course.stages);
+      try {
+        const searchResponse=await fetch("search-index.json",{cache:"no-cache"});
+        if(searchResponse.ok){
+          const entries=await searchResponse.json();
+          lessonSearch=new Map(entries.map(entry=>[entry.path,entry.content||""]));
+          searchIndexLoaded=true;
+        }
+      } catch {}
       readProgress();
       $("#brandCourse").textContent=course.shortTitle||course.title;
       $("#repoLink").href=course.repoUrl;

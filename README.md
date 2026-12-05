@@ -13,6 +13,10 @@ The portal provides course navigation and the interactive roadmap, quiz, and exp
 
 The course is for learners who want to plan and prototype business applications, workflows, integrations, and operational controls. It does not assume prior Power Platform experience. Some later labs require an approved work or school tenant and licences that may not be available to every learner. Each affected lesson describes a paper or local alternative.
 
+## Decision-first module notes
+
+Use the [14 one-page decision-first notes](docs/DECISION_FIRST_NOTES.md) before each module. They begin with the actual Staff and Attendance design, flow, API, release or governance artefact, explain the decision in plain language and provide optional formalism. Cohort feedback is captured without learner identifiers and repeated questions are added to the next revision.
+
 ## Learning outcomes
 
 Learners progress from data and canvas app foundations to model-driven apps, automation, approvals, reliability, integrations, desktop automation, ALM, governance, AI evaluation, and an end-to-end capstone. By the end of the course, a learner should be able to:

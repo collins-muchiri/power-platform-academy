@@ -41,6 +41,7 @@ nav:
       - Foundation quiz: tools/quiz-engine/index.html
       - Expression simulator: tools/expression-simulator/index.html
   - Video resources: reference/video-resources.md
+  - Decision-first notes: DECISION_FIRST_NOTES.md
   - Staff and Attendance project:
       - Project brief: projects/staff-attendance/README.md
       - Power Apps build guide: projects/staff-attendance/power-apps-build-guide.md

@@ -19,6 +19,8 @@ licence_required: free
 
 # Lesson title
 
+> **Decision-first opener:** After this note, you can [state one observable work action]. Start with the actual requirement, record, formula, flow run or release artefact that the learner must interpret before explaining the concept.
+
 ## 1. Why this matters
 
 Describe a concrete work scenario.

@@ -10,6 +10,10 @@ Learn to design, build, test and govern practical business applications and auto
 4. Use the [interactive roadmap](tools/roadmap-app/index.html) to track progress.
 5. Complete the [foundation quiz](tools/quiz-engine/index.html).
 
+## Decision-first module notes
+
+Start each module with the [14 one-page decision-first notes](DECISION_FIRST_NOTES.md). The notes pair plain-language explanations with optional formalism and practical Power Platform artefacts.
+
 ## Learning tracks
 
 - App Maker
